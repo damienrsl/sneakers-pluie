@@ -1,0 +1,697 @@
+{
+ "titre": "Il pleut, il veut une paire",
+ "chapo": "À 21 h 18, un abonné t'écrit : une sneaker qui résiste à la pluie pour l'hiver, des idées de paires, des sites ? Tu pourrais répondre trois noms. Voilà plutôt treize façons d'y penser : pour lui, pour ceux qui ne te connaissent pas, et pour toi.",
+ "meta": "Axes de réflexion · 13 chapitres · 19 questions",
+ "img": "img/",
+ "hook": "L'eau n'entre pas par la matière. Elle entre par les trous.",
+ "photo_une": {
+  "src": "flaque.jpg",
+  "cap": "Une sneaker blanche, une flaque : toute la question de l'hiver"
+ },
+ "chapitres": [
+  {
+   "titre": "Le DM",
+   "accroche": "Il demande une paire. Il a besoin de trois choses.",
+   "paras": [
+    "« Résister à la pluie » cache trois besoins qu'il ne distingue pas : garder les pieds secs, garder les pieds chauds, et ne pas ruiner la paire (daim taché, cuir gondolé, semelle qui se décolle). Une membrane règle le premier. Des chaussettes règlent le deuxième. L'entretien règle le troisième.",
+    "Et trois inconnues qu'il ne t'a pas données : son budget, le temps qu'il passe dehors chaque jour, et sa ville. Sans elles, toute réponse est un pari. Avec elles, la réponse se déduit presque seule. La première valeur que tu peux lui donner, c'est de lui apprendre à poser sa propre question."
+   ],
+   "chiffre": {
+    "v": "3",
+    "t": "besoins cachés dans une seule phrase : sec, chaud, et une paire qui survit à l'hiver."
+   },
+   "etapes": [
+    {
+     "titre": "Combien de temps dehors",
+     "texte": "Dix minutes de trajet ou deux heures de marché : ce n'est pas la même chaussure, ni le même prix."
+    },
+    {
+     "titre": "Quelle ville",
+     "texte": "Brest reçoit deux fois plus d'eau que Marseille. Paris est sous la moyenne française."
+    },
+    {
+     "titre": "Quel budget, paire neuve ou paire déjà là",
+     "texte": "Un spray à 12 € peut suffire. Une version Gore-Tex coûte 20 à 40 € de plus que la même paire sans."
+    }
+   ],
+   "quiz": {
+    "q": "Il écrit « résister à la pluie ». Quel besoin manque le plus souvent dans la réponse qu'on lui fait ?",
+    "options": [
+     "Les pieds secs",
+     "Les pieds chauds, et une paire qui survit",
+     "Le look"
+    ],
+    "bonne": 1,
+    "ok": "La membrane fait les pieds secs. Le chaud vient des chaussettes, la survie de l'entretien.",
+    "ko": "Les pieds secs, c'est la partie visible. Les deux autres besoins sont ceux qu'on oublie."
+   },
+   "photo": {
+    "src": "louvre.jpg",
+    "cap": "Paris, un jour de pluie : ceux qui te lisent sont là-dedans"
+   }
+  },
+  {
+   "titre": "L'eau",
+   "accroche": "L'eau n'entre presque jamais par la matière. Elle entre par les trous.",
+   "paras": [
+    "Une chaussure, c'est une matière percée de partout : trous d'aiguille des coutures, fente de la languette, bord du col, jonction entre la semelle et la tige. Une averse trouve ces portes bien avant d'avoir traversé le cuir.",
+    "C'est pour ça qu'une Air Force 1 en cuir prend l'eau alors que le cuir « tient » : par la languette, libre sur les côtés, et par les coutures du bout. Et c'est pour ça qu'une paire étanche se reconnaît à sa construction, pas à sa matière. C'est l'idée la plus simple et la plus neuve pour quelqu'un qui ne connaît rien."
+   ],
+   "chiffre": {
+    "v": "5",
+    "t": "portes d'entrée pour l'eau. La matière est la dernière, pas la première."
+   },
+   "etapes": [
+    {
+     "titre": "Le col",
+     "texte": "Flaque plus haute que la chaussure : l'eau entre par le haut. Aucune membrane n'y peut rien."
+    },
+    {
+     "titre": "La languette",
+     "texte": "Libre sur les côtés, elle laisse passer l'eau des lacets. Cousue aux côtés (languette à soufflet), elle ferme la porte jusqu'à sa hauteur."
+    },
+    {
+     "titre": "Les coutures",
+     "texte": "Chaque point est un trou d'aiguille. Plus la tige a de pièces, plus elle a de coutures. Les bonnes paires les scellent de l'intérieur."
+    },
+    {
+     "titre": "La jonction semelle",
+     "texte": "Là où la tige rencontre la semelle, la colle vieillit. Sur une paire usée, c'est souvent par là que ça rentre."
+    },
+    {
+     "titre": "La matière",
+     "texte": "Mesh et toile boivent tout de suite, daim et nubuck en quelques minutes, cuir lisse ciré longtemps. Dernière porte."
+    }
+   ],
+   "photo": {
+    "src": "usee.jpg",
+    "cap": "Une paire usée : tige fendue, jonction qui baille. L'eau n'a plus besoin de chercher"
+   },
+   "quiz": {
+    "q": "Sur une Air Force 1 blanche, l'eau entre d'abord…",
+    "options": [
+     "par le cuir",
+     "par la languette et les coutures",
+     "par la semelle"
+    ],
+    "bonne": 1,
+    "ok": "Le cuir tient un moment. La languette libre et les trous d'aiguille, non.",
+    "ko": "Le cuir lisse résiste plusieurs minutes. Regarde les côtés de la languette."
+   }
+  },
+  {
+   "titre": "Matières",
+   "accroche": "Le cuir n'est pas étanche. Il est lent.",
+   "paras": [
+    "Le cuir est une peau : poreuse, elle laisse passer l'eau si la pluie dure. Ciré ou graissé, il résiste longtemps. Le daim et le nubuck, fibres à nu, montrent l'eau presque tout de suite et gardent les traces de sel. Le mesh d'une running sèche en une nuit, mais il n'a jamais rien retenu.",
+    "L'idée utile pour un inconnu : classer les matières par le temps qu'elles font gagner avant que l'eau passe, et par ce qu'elles coûtent après (taches, séchage, entretien). Veja recommande d'imperméabiliser un cuir non traité tous les 3 à 6 mois : la matière se gère, elle ne se choisit pas une fois pour toutes."
+   ],
+   "chiffre": {
+    "v": "3-6 mois",
+    "t": "entre deux imperméabilisations d'un cuir non traité, selon Veja. Une matière s'entretient."
+   },
+   "tableau": {
+    "cols": [
+     "Matière",
+     "Sous la pluie"
+    ],
+    "rows": [
+     [
+      "Mesh, toile",
+      "Boit tout de suite, sèche vite"
+     ],
+     [
+      "Daim, nubuck",
+      "Marque en minutes, tache au sel"
+     ],
+     [
+      "Cuir lisse",
+      "Tient un moment, puis passe"
+     ],
+     [
+      "Cuir ciré",
+      "Tient longtemps, s'entretient"
+     ],
+     [
+      "Synthétique enduit",
+      "Ne boit pas, ne respire pas"
+     ],
+     [
+      "Caoutchouc",
+      "Étanche, pieds moites"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "mesh.jpg",
+     "cap": "Mesh : boit tout de suite, sèche en une nuit"
+    },
+    {
+     "src": "gtx-camper.jpg",
+     "cap": "Nubuck : marque en minutes, s'entretient (ici doublé Gore-Tex)"
+    }
+   ],
+   "quiz": {
+    "q": "Vrai ou faux : le cuir est étanche.",
+    "options": [
+     "Vrai",
+     "Faux : poreux, il tient un moment puis passe",
+     "Vrai, seulement l'hiver"
+    ],
+    "bonne": 1,
+    "ok": "Une peau respire, donc elle boit. Cirée, elle tient longtemps.",
+    "ko": "Le cuir est une peau. Il est lent, pas étanche."
+   }
+  },
+  {
+   "titre": "Membrane",
+   "accroche": "Une moustiquaire pour l'eau : la goutte ne passe pas, la vapeur si.",
+   "paras": [
+    "Une membrane Gore-Tex, c'est un film de PTFE expansé troué de plus de 1,4 milliard de pores par centimètre carré. Chaque pore est 20 000 fois plus petit qu'une goutte d'eau et 700 fois plus grand qu'une molécule de vapeur. La pluie reste dehors, la transpiration sort. C'est l'image qui fait comprendre une membrane à n'importe qui.",
+    "Dans une sneaker, ce film est soit une chaussette interne collée entre la tige et la doublure (construction « bootie »), soit collé directement sur la tige (« Invisible Fit » : moins d'eau absorbée, séchage plus rapide). Gore annonce plus de 28 000 mm de colonne d'eau et garantit des pieds au sec pour la durée de vie utile, premier propriétaire, preuve d'achat en main. Depuis 2025, la membrane ePE est sans PFAS.",
+    "Le piège de langage : GTX, Gore-Tex, Waterproof, WP+, MTE-2 et MTE-3 veulent dire membrane. « Shield » chez Nike, « water-resistant », « déperlant », « hydrofuge » veulent dire traitement de surface : Nike le dit lui-même, Shield pour une averse légère, Gore-Tex pour la vraie pluie."
+   ],
+   "chiffre": {
+    "v": "1,4 Md",
+    "t": "de pores par cm² dans une membrane Gore-Tex, chacun 20 000 fois plus petit qu'une goutte."
+   },
+   "tableau": {
+    "cols": [
+     "Sur l'étiquette",
+     "En vrai"
+    ],
+    "rows": [
+     [
+      "GTX, Gore-Tex",
+      "Membrane, étanche"
+     ],
+     [
+      "Waterproof, WP+, OutDry",
+      "Membrane maison, étanche"
+     ],
+     [
+      "MTE-2, MTE-3 (Vans)",
+      "Membrane (HydroGuard, Gore-Tex)"
+     ],
+     [
+      "Shield, MTE-1, water-resistant",
+      "Traitement, averse légère"
+     ],
+     [
+      "Déperlant, hydrofuge",
+      "Traitement, à refaire"
+     ],
+     [
+      "Rien d'écrit",
+      "Pas prévu pour la pluie"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "gtx-brooks.jpg",
+    "cap": "L'étiquette Gore-Tex : une membrane entre la tige et la doublure"
+   },
+   "quiz": {
+    "q": "Nike « Shield », c'est…",
+    "options": [
+     "une membrane, comme le Gore-Tex",
+     "un traitement déperlant : averse légère seulement",
+     "une semelle pour le mouillé"
+    ],
+    "bonne": 1,
+    "ok": "Nike réserve Gore-Tex aux paires « waterproof ». Shield, c'est la surface.",
+    "ko": "Non. Nike lui-même sépare les deux : Shield pour la pluie légère, Gore-Tex pour la vraie."
+   }
+  },
+  {
+   "titre": "La goutte",
+   "accroche": "Si la goutte perle, c'est bon. Si elle s'étale, c'est fini.",
+   "paras": [
+    "Le déperlant (DWR) est une couche invisible qui fait perler l'eau sur la tige. Il protège la matière, pas la chaussure : l'eau roule au lieu d'entrer dans les fibres. Il s'use avec les frottements et le lavage : 6 à 12 mois de port régulier pour un traitement d'usine, 2 à 8 semaines pour un spray du commerce selon la marque (Crep Protect 2 à 3 semaines, Jason Markk un mois, Liquiproof 6 à 8 semaines).",
+    "Depuis le 1er janvier 2026, la France interdit les PFAS, les « polluants éternels », dans les vêtements, les chaussures et les imperméabilisants ; l'Union européenne limite le PFHxA depuis le 10 octobre 2026. Les nouveaux déperlants sans fluor tiennent moins longtemps que les anciens. D'où l'importance du geste : refaire la couche.",
+    "Le test, à montrer à quelqu'un qui ne connaît rien : une goutte d'eau sur la tige. Elle perle et roule, le traitement est vivant. Elle s'étale et fonce la matière, il est mort. Dix secondes, zéro matériel."
+   ],
+   "chiffre": {
+    "v": "12 €",
+    "t": "un spray Nikwax chez Decathlon. Le geste le moins cher de tout ce dossier."
+   },
+   "etapes": [
+    {
+     "titre": "Nettoyer",
+     "texte": "Brosse sèche pour le daim, chiffon humide pour le cuir. Un spray posé sur une tache l'enferme."
+    },
+    {
+     "titre": "Choisir le produit",
+     "texte": "Spray pour daim, nubuck, mesh et toile. Crème ou cire pour le cuir lisse. Un daim clair peut foncer : tester un coin caché."
+    },
+    {
+     "titre": "Deux couches fines",
+     "texte": "À 20 cm, en laissant sécher entre les deux, loin de tout radiateur."
+    },
+    {
+     "titre": "Refaire",
+     "texte": "Dès que la goutte ne perle plus. En hiver de ville, toutes les 2 à 8 semaines selon le produit."
+    }
+   ],
+   "quiz": {
+    "q": "Un spray imperméabilisant sur une sneaker en mesh…",
+    "options": [
+     "la rend étanche pour l'hiver",
+     "fait perler l'eau quelques semaines, puis il faut refaire",
+     "abîme le mesh"
+    ],
+    "bonne": 1,
+    "ok": "Déperlant, pas étanche. Et le mesh reste ouvert : l'eau finit par passer.",
+    "ko": "Un spray fait perler. Il ne bouche pas un mesh, et il s'use en 2 à 8 semaines."
+   }
+  },
+  {
+   "titre": "Semelle",
+   "accroche": "Sec mais par terre, c'est raté.",
+   "paras": [
+    "La semelle fait deux choses sous la pluie : elle accroche et elle isole. L'accroche vient de deux facteurs séparés : la gomme (sa capacité à coller sur un sol mouillé) et le dessin des crampons (sa capacité à mordre). Une gomme tendre tient sur le pavé mouillé et s'use plus vite. Des crampons profonds mordent la boue et glissent sur le carrelage d'un métro.",
+    "Vibram Megagrip, Continental chez adidas, Michelin chez certaines trail : des gommes conçues pour le mouillé. Aucune mesure indépendante publiée, mais la différence avec une semelle lisse de lifestyle se sent au premier passage piéton. Deuxième rôle, l'isolation : une semelle fine transmet le froid du trottoir, une semelle épaisse ou une semelle intérieure en feutre garde la chaleur. Ce n'est pas l'étanchéité, mais c'est ce que les gens ressentent.",
+    "Et la jonction semelle-tige vieillit : sur une paire de deux ans, c'est souvent par là que l'eau entre, pas par la tige."
+   ],
+   "chiffre": {
+    "v": "2",
+    "t": "facteurs pour l'accroche : la gomme qui colle, les crampons qui mordent. Rarement les deux ensemble."
+   },
+   "liste": [
+    {
+     "titre": "La gomme",
+     "texte": "Un nom (Megagrip, Continental, Michelin) veut dire pensée pour le mouillé. Pas de nom : lifestyle, à tester sur une plaque d'égout."
+    },
+    {
+     "titre": "Le dessin",
+     "texte": "Des crampons séparés évacuent l'eau. Une semelle plate et lisse glisse dès la première feuille morte."
+    },
+    {
+     "titre": "L'épaisseur",
+     "texte": "Plus la semelle est épaisse, moins le froid remonte. Une semelle intérieure en laine ou en feutre fait le reste."
+    },
+    {
+     "titre": "La jonction",
+     "texte": "Colle apparente ou bord qui baille : l'eau entre là. À regarder sur une paire d'occasion."
+    }
+   ],
+   "photo": {
+    "src": "semelle.jpg",
+    "cap": "Une gomme Vibram : le nom sur la semelle dit si elle est pensée pour le mouillé"
+   },
+   "quiz": {
+    "q": "Sur un passage piéton mouillé, ce qui compte le plus…",
+    "options": [
+     "la profondeur des crampons",
+     "la gomme : sa capacité à coller sur une surface lisse",
+     "le poids de la chaussure"
+    ],
+    "bonne": 1,
+    "ok": "Les crampons mordent la boue. Sur le lisse mouillé, c'est la gomme qui travaille.",
+    "ko": "Les crampons profonds servent dans la boue. Sur une bande blanche mouillée, c'est la gomme."
+   }
+  },
+  {
+   "titre": "Le choix",
+   "accroche": "Étanche, respirant, beau : tu en choisis deux.",
+   "paras": [
+    "Une membrane ferme la chaussure. Elle respire (Gore annonce un RET sous 10, « très respirant » sur l'échelle ISO), mais moins qu'un mesh ouvert : pied plus chaud, et si l'eau entre par le col, elle ressort lentement. Un cuir ciré respire mieux et vieillit bien, mais réclame un geste tous les deux mois. Un mesh fin laisse tout passer et sèche en une nuit.",
+    "Il n'y a pas de bonne réponse. Il y a un compromis par usage. C'est ça, la connaissance à transmettre : pas « la meilleure paire », mais « ce que tu acceptes de perdre »."
+   ],
+   "chiffre": {
+    "v": "RET < 10",
+    "t": "la respirabilité annoncée par Gore pour ses chaussures. Très respirant sur l'échelle ISO, moins qu'un mesh nu."
+   },
+   "tableau": {
+    "cols": [
+     "Choix",
+     "Ce que tu perds"
+    ],
+    "rows": [
+     [
+      "Membrane",
+      "Un peu d'air, 20 à 40 €"
+     ],
+     [
+      "Cuir ciré",
+      "Un geste tous les 2 mois"
+     ],
+     [
+      "Mesh + chaussettes",
+      "Les pieds secs, pas le confort"
+     ],
+     [
+      "Botte caoutchouc",
+      "Le look, les pieds moites"
+     ]
+    ]
+   },
+   "citation": "Pas la meilleure paire : ce que tu acceptes de perdre.",
+   "quiz": {
+    "q": "Il marche 10 minutes sous une pluie fine, puis passe 8 h dans un bureau chauffé. Le meilleur compromis ?",
+    "options": [
+     "Une membrane Gore-Tex",
+     "Un cuir lisse traité, ou un daim sprayé",
+     "Une botte en caoutchouc"
+    ],
+    "bonne": 1,
+    "ok": "Dix minutes de pluie fine, un cuir traité les tient. Et il respire toute la journée.",
+    "ko": "Membrane ou caoutchouc, c'est 8 h de pied chaud pour 10 minutes de pluie."
+   },
+   "photo": {
+    "src": "pluie.jpg",
+    "cap": "Longtemps dehors sous l'averse : le cas où la membrane se justifie"
+   }
+  },
+  {
+   "titre": "La ville",
+   "accroche": "Brest reçoit deux fois plus d'eau que Marseille. La même paire ne peut pas servir aux deux.",
+   "paras": [
+    "La pluie n'est pas la même partout. Normales Météo-France 1991-2020 : 1 230 mm par an à Brest, 925 à Bordeaux, 821 à Lyon, 740 à Lille, 636 à Strasbourg, 634 à Paris, 532 à Marseille. Brest compte 159 jours de pluie, Paris 109. Paris est sous la moyenne française (935 mm) : un Parisien a surtout besoin d'une paire qui encaisse la pluie fine et sèche vite.",
+    "Croise la ville avec le temps passé dehors : dix minutes de trajet, ou une journée de marché. Le schéma tient en deux axes, et chaque case donne une famille, pas un modèle. C'est ce que tu peux adapter à chaque personne qui t'écrit, d'où qu'elle vienne."
+   ],
+   "chiffre": {
+    "v": "1 230 mm",
+    "t": "de pluie par an à Brest, contre 634 à Paris et 532 à Marseille."
+   },
+   "tableau": {
+    "cols": [
+     "Ville et temps dehors",
+     "Famille"
+    ],
+    "rows": [
+     [
+      "Sud ou Paris, moins de 30 min",
+      "Cuir ou daim traité"
+     ],
+     [
+      "Sud ou Paris, plus d'une heure",
+      "Membrane, basse"
+     ],
+     [
+      "Ouest ou Nord, moins de 30 min",
+      "Cuir ciré, ou membrane"
+     ],
+     [
+      "Ouest ou Nord, plus d'une heure",
+      "Membrane mi-haute, col fermé"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "paris-pluie.jpg",
+    "cap": "Paris sous la pluie : 634 mm par an, 109 jours de pluie, sous la moyenne nationale"
+   },
+   "quiz": {
+    "q": "Paris, par rapport à la moyenne française de pluie…",
+    "options": [
+     "au-dessus",
+     "en dessous : 634 mm contre 935",
+     "pareil"
+    ],
+    "bonne": 1,
+    "ok": "La pluie fine parisienne mouille, mais elle n'est pas Brest. Une paire qui sèche vite suffit souvent.",
+    "ko": "634 mm à Paris contre 935 en moyenne. Brest est à 1 230."
+   }
+  },
+  {
+   "titre": "Familles",
+   "accroche": "Six familles. Les noms ne sont que des exemples.",
+   "paras": [
+    "Une famille se reconnaît à sa construction, pas à sa marque. Donner une famille plutôt qu'un modèle, c'est la différence entre vendre et apprendre : la personne peut ensuite chercher seule, y compris sur Vinted.",
+    "Prix relevés le 2 décembre 2026 sur des sites français ou européens, en plein Black Friday : ils bougent. Ils servent à situer, pas à acheter."
+   ],
+   "chiffre": {
+    "v": "6",
+    "t": "familles, de 50 à 200 €. Aucune n'est « la meilleure » : chacune répond à une case du tableau précédent."
+   },
+   "etapes": [
+    {
+     "titre": "Lifestyle Gore-Tex",
+     "texte": "La paire connue, en version membrane, basse, 140 à 160 €. Nike Air Force 1 Gore-Tex 159,99 €, Dunk Low Gore-Tex 139,99 €, Converse Chuck 70 Gore-Tex autour de 120 €."
+    },
+    {
+     "titre": "Trail portée en ville",
+     "texte": "Membrane Gore ou maison, basse, grip pensé pour le mouillé, 150 à 200 € et souvent 30 % de moins en promo. Salomon XT-6 Gore-Tex 200 €, Hoka Speedgoat 6 GTX 180 €, On Cloudvista 2 Waterproof 180 €."
+    },
+    {
+     "titre": "Cuir à entretenir",
+     "texte": "Aucune membrane, 90 à 150 €, un geste tous les 2 à 6 mois. Veja Campo, ou n'importe quelle paire en cuir lisse déjà dans le placard, avec une crème."
+    },
+    {
+     "titre": "Mi-haute, col fermé",
+     "texte": "Membrane Gore-Tex, HydroGuard ou WP+, col qui monte au-dessus des flaques, 100 à 160 €. Vans Sk8-Hi MTE-2 (145 €, vue à 94 €), Palladium Pampa WP+ 140 à 160 €, Timberland Sprint Trekker Mid GTX dès 99 €."
+    },
+    {
+     "titre": "Japonaise de pluie",
+     "texte": "Caoutchouc moulé, pensée pour la mousson, 150 à 190 €. Moonstar Alweather 146 à 189 € chez END. ou Afura (expédient en France)."
+    },
+    {
+     "titre": "Outdoor pas chère",
+     "texte": "Membrane maison, mi-haute, look rando assumé, 50 à 100 €. Quechua NH500 cuir 49,99 à 59,99 € chez Decathlon, Timberland Sprint Trekker Low GTX dès 75 €."
+    }
+   ],
+   "quiz": {
+    "q": "Pour quelqu'un qui n'a pas 150 €, la famille la plus logique ?",
+    "options": [
+     "Une trail Gore-Tex en promo",
+     "Sa paire en cuir actuelle plus une crème, ou une outdoor à 50-75 €",
+     "Attendre les soldes"
+    ],
+    "bonne": 1,
+    "ok": "Le geste à 12 € d'abord. L'outdoor à 50 € ensuite. La membrane à 150 € en dernier.",
+    "ko": "Les promos trail existent, mais la paire déjà là plus une crème coûte 12 €."
+   }
+  },
+  {
+   "titre": "Le prix",
+   "accroche": "La même paire, avec et sans membrane : 20 à 40 € d'écart.",
+   "paras": [
+    "Nike Air Force 1 '07 : 119,99 €. La même en Gore-Tex, semelle Vibram : 159,99 €. Salomon XT-6 : 180 €. XT-6 Gore-Tex : 200 €. En running, la version membrane coûte en général 15 à 30 de plus. C'est le prix d'un film, d'une languette fermée et de coutures scellées.",
+    "En face : un spray à 12 ou 16 €, qui tient quelques semaines. Des chaussettes mérinos à 16 €. Des chaussettes imperméables à 36 ou 50 €. Pour un trajet court, le bas de l'échelle suffit. Pour une heure dehors chaque jour, l'écart de 40 € se justifie : c'est la seule solution qui ne demande aucun geste."
+   ],
+   "chiffre": {
+    "v": "+40 €",
+    "t": "entre une Air Force 1 '07 (119,99 €) et la même en Gore-Tex (159,99 €)."
+   },
+   "tableau": {
+    "cols": [
+     "Geste",
+     "Prix"
+    ],
+    "rows": [
+     [
+      "Spray Nikwax (Decathlon)",
+      "11,99 €"
+     ],
+     [
+      "Collonil Waterstop 400 ml",
+      "environ 16 €"
+     ],
+     [
+      "Chaussettes mérinos",
+      "16 €"
+     ],
+     [
+      "Chaussettes imperméables",
+      "36 à 50 €"
+     ],
+     [
+      "Écart Gore-Tex, même paire",
+      "20 à 40 €"
+     ]
+    ]
+   },
+   "quiz": {
+    "q": "L'écart entre une XT-6 et une XT-6 Gore-Tex chez Salomon ?",
+    "options": [
+     "20 €",
+     "60 €",
+     "100 €"
+    ],
+    "bonne": 0,
+    "ok": "180 € contre 200 €. Le film coûte moins cher qu'on croit.",
+    "ko": "180 € contre 200 € : 20 € d'écart."
+   }
+  },
+  {
+   "titre": "Où",
+   "accroche": "Ne cherche pas « sneaker pluie ». Cherche les mots que les marques utilisent.",
+   "paras": [
+    "Les sites ne rangent pas par « pluie ». Ils rangent par technologie. Le mot-clé fait tout : GTX ou Gore-Tex chez Nike, adidas, New Balance, Converse, Salomon, Hoka, Merrell, Asics et Timberland ; MTE chez Vans ; WP+ chez Palladium ; Waterproof chez On et Timberland ; OutDry chez Columbia.",
+    "Quatre types d'endroits, dans cet ordre : les sites outdoor (Snowleader, Alltricks, i-Run, Hardloop, Ekosport : trail et rando à membrane, souvent 30 % de moins), les sites sneakers (Footpatrol, END., Courir, Footshop : lifestyle Gore-Tex et collabs), la page Gore-Tex de chaque marque (nike.com/fr/w/gore-tex, vans.com/mte), et l'occasion (Vinted, Goat : taper GTX, Gore-Tex, MTE, waterproof). Apprendre le mot à quelqu'un, c'est lui donner le site en même temps."
+   ],
+   "chiffre": {
+    "v": "6 mots",
+    "t": "qui veulent dire membrane : GTX, Gore-Tex, MTE-2 ou 3, WP+, Waterproof, OutDry."
+   },
+   "liste": [
+    {
+     "titre": "Le mot",
+     "texte": "GTX, Gore-Tex, MTE, WP+, Waterproof, OutDry. Jamais « pluie »."
+    },
+    {
+     "titre": "Le filtre",
+     "texte": "Outdoor : rayon trail ou rando, filtre « imperméable ». Sneakers : recherche « Gore-Tex »."
+    },
+    {
+     "titre": "La fiche",
+     "texte": "Vérifier trois choses : la membrane nommée, la languette à soufflet, la hauteur du col."
+    },
+    {
+     "titre": "L'occasion",
+     "texte": "Vinted avec les mêmes mots. Une membrane d'occasion marche encore si la tige n'est pas fendue et la jonction semelle propre."
+    }
+   ],
+   "quiz": {
+    "q": "Sur Vinted, le mot qui trouve une paire étanche…",
+    "options": [
+     "« pluie »",
+     "« GTX » ou « Gore-Tex »",
+     "« hiver »"
+    ],
+    "bonne": 1,
+    "ok": "Les vendeurs copient le nom du modèle. Le nom contient GTX.",
+    "ko": "Personne n'écrit « pluie » dans une annonce. Le nom du modèle contient GTX."
+   }
+  },
+  {
+   "titre": "À toi",
+   "accroche": "Répondre à un abonné, parler à un inconnu : même mécanique.",
+   "paras": [
+    "À l'abonné, la réponse en cinq temps : ses trois réponses (temps dehors, ville, budget), un principe (l'eau entre par les portes, pas par la matière), une famille, un geste (le test de la goutte, un spray), le lien en dernier. Il repart avec une méthode, pas une référence.",
+    "À l'inconnu, la vulgarisation tient en trois étages : ce qu'on croit (le cuir est étanche, une paire « waterproof » garde les pieds secs dans une flaque), ce qui se passe vraiment (les cinq portes, la moustiquaire, la goutte qui perle), ce qu'on fait (la famille selon l'usage, le geste à 12 €). Chaque étage surprend un peu plus que le précédent. Les mots sont les tiens.",
+    "Ce que tu ne dis pas : « la meilleure paire ». Tu donnes la façon de voir. C'est ce qui fait revenir un abonné, et c'est ce qui fait qu'un inconnu reste."
+   ],
+   "chiffre": {
+    "v": "5",
+    "t": "temps pour une réponse qui apprend : ses réponses, un principe, une famille, un geste, le lien en dernier."
+   },
+   "etapes": [
+    {
+     "titre": "Ses trois réponses",
+     "texte": "Temps dehors, ville, budget. Sans elles, pas de réponse : une question en retour."
+    },
+    {
+     "titre": "Un principe",
+     "texte": "L'eau entre par les portes. Une phrase, une image : la moustiquaire ou la goutte."
+    },
+    {
+     "titre": "Une famille",
+     "texte": "Pas un modèle. Une construction qu'il saura reconnaître seul, même sur Vinted."
+    },
+    {
+     "titre": "Un geste",
+     "texte": "Le test de la goutte, ou un spray à 12 €. Il peut le faire ce soir."
+    },
+    {
+     "titre": "Le lien, en dernier",
+     "texte": "S'il en faut un. Jamais avant le conseil."
+    }
+   ],
+   "photo": {
+    "src": "flaque2.jpg",
+    "cap": "Sauter la flaque ou la traverser : la question de départ, vue autrement"
+   },
+   "citation": "Une méthode, pas une référence.",
+   "quiz": {
+    "q": "Pour quelqu'un qui ne te connaît pas, l'étage qui le fait rester…",
+    "options": [
+     "Les noms de paires",
+     "Ce qui se passe vraiment : les cinq portes, la moustiquaire",
+     "Le lien"
+    ],
+    "bonne": 1,
+    "ok": "Les noms, il les trouve partout. Le pourquoi, presque nulle part.",
+    "ko": "Les noms de paires, tout le monde les donne. Le pourquoi fait la différence."
+   }
+  },
+  {
+   "titre": "Jeu",
+   "accroche": "Sept idées reçues. Une par jour pour la semaine.",
+   "paras": [
+    "Tout ce qui précède, en sept questions. Ce sont les phrases qu'on entend le plus. Chacune peut devenir un moment de vulgarisation, dans tes mots."
+   ],
+   "chiffre": {
+    "v": "7",
+    "t": "idées reçues sur la pluie et les sneakers. Toutes fausses, toutes entendues cette semaine."
+   },
+   "quiz": [
+    {
+     "q": "Le cuir est étanche.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Poreux : il tient, puis passe. Ciré, il tient longtemps.",
+     "ko": "Le cuir est une peau. Il est lent, pas étanche."
+    },
+    {
+     "q": "Une paire Gore-Tex garde les pieds secs dans une flaque profonde.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Au-dessus du col, rien ne protège.",
+     "ko": "La membrane s'arrête au col. La flaque, non."
+    },
+    {
+     "q": "Un spray rend une sneaker en mesh étanche pour l'hiver.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Il fait perler quelques semaines. Le mesh reste ouvert.",
+     "ko": "Déperlant, pas étanche. Et 2 à 8 semaines de tenue."
+    },
+    {
+     "q": "Une chaussure imperméable est forcément chaude.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Sec et chaud sont deux problèmes. La chaleur vient de la semelle et des chaussettes.",
+     "ko": "Une membrane n'isole pas. Les chaussettes, si."
+    },
+    {
+     "q": "Nike Shield et Nike Gore-Tex, c'est pareil.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Shield : traitement, averse légère. Gore-Tex : membrane.",
+     "ko": "Nike lui-même sépare les deux."
+    },
+    {
+     "q": "Des chaussettes en coton mouillées gardent les pieds au chaud.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le coton mouillé refroidit le pied. La laine garde de la chaleur même humide.",
+     "ko": "Coton mouillé, pied froid. Laine ou synthétique."
+    },
+    {
+     "q": "Faire sécher ses sneakers sur le radiateur, c'est le plus rapide.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Rapide et destructeur : le cuir se fendille, la colle lâche. Papier journal, loin du chauffage.",
+     "ko": "Le radiateur fendille le cuir et décolle la semelle. Papier journal."
+    }
+   ],
+   "citation": "Sept idées reçues, sept moments de vulgarisation.",
+   "note": "Sources : gore-tex.com (membrane, Invisible Fit, garantie, RET), nike.com/fr (prix Air Force 1, Shield), salomon.com/fr-fr (XT-6), Vans (MTE), Columbia (OutDry), Météo-France normales 1991-2020 (via previmet.com et Wikipédia), American Chemical Society (fibres), sustain20.com et ECHA (PFAS), Quartz (languette à soufflet), sneakeressentials.com (tenue des sprays), Decathlon, Veja, END., Hardloop, i-Run, Alltricks (prix relevés le 02/12/2026). Photos : Dominik Martin et Dan Carlson (Unsplash, CC0), Tangopaso (domaine public), Todd Huffman (CC BY 2.0), Krho Léna (CC BY 3.0), Petar Milošević (CC BY-SA 4.0), Norio Nakayama (CC BY-SA 2.0), TudorTulok (CC BY-SA 4.0), Vincent Anderlucci (CC BY 2.0), « Wet Af » (CC BY-SA 4.0), Wikimedia Commons."
+  }
+ ],
+ "credits": []
+}
